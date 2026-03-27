@@ -42,7 +42,7 @@ export const Register=async(req,res)=>{
         }
         await transporter.sendMail(mailOptions);
 
-        res.status(200).json({message:"User registered successfully"});
+        res.status(200).json({success:true ,message:"User registered successfully"});
 
     }
     catch(err)
