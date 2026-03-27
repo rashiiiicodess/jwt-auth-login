@@ -39,5 +39,5 @@ const userSchema=new mongooose.Schema({
     }
 
 })
-const userModal=mongooose.moodels.user ||mongooose.model('user',userSchema);
+const userModal=mongooose.models.user ||mongooose.model('user',userSchema);
 export default userModal;
